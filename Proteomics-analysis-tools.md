@@ -12,6 +12,7 @@
   - https://bioconda.github.io/recipes/pyteomics/README.html
 - __sapFinder__: https://bioconductor.org/packages/3.11/bioc/html/sapFinder.html
 - https://bioconda.github.io/recipes/bioconductor-rforproteomics/README.html
+- __PyQuant__: https://chris7.github.io/pyquant/
 
 ## Commercial
 
